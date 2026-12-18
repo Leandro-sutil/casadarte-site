@@ -1,0 +1,152 @@
+{
+  "amber-oak": {
+    "width": 768,
+    "height": 1664,
+    "hex": "#9b693c"
+  },
+  "armani-nero": {
+    "width": 404,
+    "height": 875,
+    "hex": "#222423"
+  },
+  "black": {
+    "width": 720,
+    "height": 1560,
+    "hex": "#010101"
+  },
+  "bronze-patina": {
+    "width": 400,
+    "height": 867,
+    "hex": "#232220"
+  },
+  "brushed-gold": {
+    "width": 595,
+    "height": 1289,
+    "hex": "#c1a272"
+  },
+  "brushed-silver": {
+    "width": 376,
+    "height": 815,
+    "hex": "#7e7e7e"
+  },
+  "cement-grey": {
+    "width": 1152,
+    "height": 2496,
+    "hex": "#a9a5a0"
+  },
+  "corten": {
+    "width": 736,
+    "height": 1595,
+    "hex": "#855237"
+  },
+  "dark-blue": {
+    "width": 785,
+    "height": 1701,
+    "hex": "#142247"
+  },
+  "dark-grey": {
+    "width": 736,
+    "height": 1595,
+    "hex": "#2c2c2e"
+  },
+  "etruscan-grey": {
+    "width": 736,
+    "height": 1595,
+    "hex": "#7c7873"
+  },
+  "grey": {
+    "width": 1152,
+    "height": 2496,
+    "hex": "#5f5f5f"
+  },
+  "grigio-marquina": {
+    "width": 600,
+    "height": 1300,
+    "hex": "#5c5d5f"
+  },
+  "lavender": {
+    "width": 736,
+    "height": 1595,
+    "hex": "#7b66a9"
+  },
+  "lilac": {
+    "width": 1152,
+    "height": 2496,
+    "hex": "#b992ed"
+  },
+  "line-oak": {
+    "width": 736,
+    "height": 1595,
+    "hex": "#c2ae9a"
+  },
+  "lombarda-grigio": {
+    "width": 725,
+    "height": 1571,
+    "hex": "#5c5c5d"
+  },
+  "middle-grey": {
+    "width": 736,
+    "height": 1595,
+    "hex": "#a4a2a5"
+  },
+  "nero-marquina": {
+    "width": 900,
+    "height": 1950,
+    "hex": "#212121"
+  },
+  "pink": {
+    "width": 736,
+    "height": 1595,
+    "hex": "#84264a"
+  },
+  "raw-travertine": {
+    "width": 1200,
+    "height": 2600,
+    "hex": "#ddd1c1"
+  },
+  "turquoise": {
+    "width": 974,
+    "height": 2110,
+    "hex": "#158088"
+  },
+  "white": {
+    "width": 300,
+    "height": 650,
+    "hex": "#ffffff"
+  },
+  "white-marble": {
+    "width": 1200,
+    "height": 2600,
+    "hex": "#fbfbfb"
+  },
+  "roger-ne70": {
+    "width": 3147,
+    "height": 1749,
+    "hex": "#c8beab"
+  },
+  "roger-nf98": {
+    "width": 2828,
+    "height": 1615,
+    "hex": "#7c6d5e"
+  },
+  "roger-nf99": {
+    "width": 3147,
+    "height": 1440,
+    "hex": "#b7a995"
+  },
+  "roger-nh36": {
+    "width": 2881,
+    "height": 1620,
+    "hex": "#8b8175"
+  },
+  "roger-mk14b": {
+    "width": 1525,
+    "height": 5000,
+    "hex": "#434343"
+  },
+  "roger-mk15": {
+    "width": 2922,
+    "height": 1698,
+    "hex": "#d6bd9d"
+  }
+}
